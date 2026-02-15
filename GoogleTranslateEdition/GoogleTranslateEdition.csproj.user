@@ -1,0 +1,5 @@
+﻿<Project>
+  <PropertyGroup>
+    <OutputPath>$(AppData)/OuterWildsModManager/OWML/Mods/Owen_013.GoogleTranslateEdition</OutputPath>
+  </PropertyGroup>
+</Project>
